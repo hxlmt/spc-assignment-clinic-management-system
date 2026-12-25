@@ -1,0 +1,28 @@
+{
+  "exit": 0,
+  "passed": true,
+  "markers": {
+    "Login successful": true,
+    "Patient registered successfully": true,
+    "Phone number updated successfully": true,
+    "APPOINTMENT BOOKED SUCCESSFULLY": true,
+    "APPOINTMENT RESCHEDULED": true,
+    "Appointment cancelled successfully": true,
+    "NEXT PATIENT": true,
+    "Consultation recorded successfully": true,
+    "Medicine prescribed successfully": true,
+    "Medicine stock updated successfully": true,
+    "Medicine deleted successfully": true,
+    "Bill generated successfully": true,
+    "Insufficient payment": true,
+    "Payment successful": true,
+    "Duplicate payment rejected": true,
+    "CLINIC RECEIPT": true,
+    "DAILY REVENUE REPORT": true,
+    "DISEASE STATISTICS REPORT": true,
+    "DOCTOR WORKLOAD REPORT": true,
+    "REVENUE SUMMARY REPORT": true,
+    "MEDICINE USAGE REPORT": true,
+    "Goodbye!": true
+  }
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "scenario": "duplicate-bill",
+    "passed": true,
+    "exit": 0,
+    "detail": ""
+  },
+  {
+    "scenario": "cash-rounding",
+    "passed": true,
+    "exit": 0,
+    "detail": ""
+  },
+  {
+    "scenario": "latest-consultation",
+    "passed": true,
+    "exit": 0,
+    "detail": ""
+  },
+  {
+    "scenario": "unpaid-revenue",
+    "passed": true,
+    "exit": 0,
+    "detail": ""
+  },
+  {
+    "scenario": "expired-stock",
+    "passed": true,
+    "exit": 0,
+    "detail": ""
+  },
+  {
+    "scenario": "seed-dates",
+    "passed": true,
+    "exit": 0,
+    "detail": ""
+  },
+  {
+    "scenario": "queue-status",
+    "passed": true,
+    "exit": 0,
+    "detail": ""
+  },
+  {
+    "scenario": "billed-prescription",
+    "passed": true,
+    "exit": 0,
+    "detail": ""
+  },
+  {
+    "scenario": "missing-price",
+    "passed": true,
+    "exit": 0,
+    "detail": ""
+  },
+  {
+    "scenario": "prescription-expiry",
+    "passed": true,
+    "exit": 0,
+    "detail": ""
+  },
+  {
+    "scenario": "appointment-changes",
+    "passed": true,
+    "exit": 0,
+    "detail": ""
+  },
+  {
+    "scenario": "inventory-management",
+    "passed": true,
+    "exit": 0,
+    "detail": ""
+  },
+  {
+    "scenario": "staff-registration",
+    "passed": true,
+    "exit": 0,
+    "detail": ""
+  },
+  {
+    "scenario": "payment-validation",
+    "passed": true,
+    "exit": 0,
+    "detail": ""
+  },
+  {
+    "scenario": "flow",
+    "passed": true,
+    "exit": 0,
+    "detail": ""
+  }
+]

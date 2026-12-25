@@ -1,0 +1,62 @@
+[
+  {
+    "scenario": "duplicate-bill",
+    "passed": false,
+    "exit": 1,
+    "detail": "TEST FAIL: duplicate-bill: Duplicate consultation was billed twice"
+  },
+  {
+    "scenario": "cash-rounding",
+    "passed": false,
+    "exit": 1,
+    "detail": "TEST FAIL: cash-rounding: Total not rounded to cents"
+  },
+  {
+    "scenario": "latest-consultation",
+    "passed": false,
+    "exit": 1,
+    "detail": "TEST FAIL: latest-consultation: Latest consultation uses insertion order"
+  },
+  {
+    "scenario": "unpaid-revenue",
+    "passed": false,
+    "exit": 1,
+    "detail": "TEST FAIL: unpaid-revenue: Unpaid bill counted as revenue"
+  },
+  {
+    "scenario": "expired-stock",
+    "passed": false,
+    "exit": 1,
+    "detail": "TEST FAIL: expired-stock: Expired inventory accepted"
+  },
+  {
+    "scenario": "seed-dates",
+    "passed": false,
+    "exit": 1,
+    "detail": "TEST FAIL: seed-dates: Malformed seed expiry"
+  },
+  {
+    "scenario": "queue-status",
+    "passed": false,
+    "exit": 1,
+    "detail": "TEST FAIL: queue-status: Calling patient prematurely completes appointment"
+  },
+  {
+    "scenario": "billed-prescription",
+    "passed": false,
+    "exit": 1,
+    "detail": "TEST FAIL: billed-prescription: Billed consultation prescription was changed"
+  },
+  {
+    "scenario": "missing-price",
+    "passed": false,
+    "exit": 1,
+    "detail": "TEST FAIL: missing-price: Missing medicine silently priced at zero"
+  },
+  {
+    "scenario": "flow",
+    "passed": true,
+    "exit": 0,
+    "detail": ""
+  }
+]
